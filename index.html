@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>my resume with html</title>
+        <style>
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+img {
+    width: 80px;
+    display: block;
+    margin: 10px auto 10px;
+}
+
+.name {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #7c3aed;
+    margin: 5px;
+}
+
+.role {
+    text-align: center;
+    font-size: 1.2rem;
+    color: #16a34a;
+    margin: 20px;
+}
+
+section {
+    max-width: 900px;
+    margin: 20px auto;
+    background: #ffffff;
+    padding: 20px 30px;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+}
+
+h2 {
+    display:inline-block;
+    color: #7c3aed;
+   background: #e4e5e7;
+    color: #1e40af;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 6px;
+}
+
+hr {
+    width: 90%;
+    margin: 20px auto;
+    border: 1px solid #ddd;
+}
+
+.edu-detail {
+    border-left: 6px solid #7c3aed;
+    padding-left: 15px;
+    margin-bottom: 15px;
+}
+
+.edu-head {
+    font-size: 1.2rem;
+    color: #111;
+}
+
+.edu-date {
+    color: #6b7280;
+    font-size: 0.9rem;
+}
+
+#add-detail ul {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+#add-detail li {
+    width: 45%;
+    margin-bottom: 10px;
+}
+
+#add-detail span {
+    color: #2563eb;
+    font-weight: 500;
+}
+
+.cert-item {
+    list-style: none;
+    line-height: 1.8;
+}
+.cert-name{
+    border-left: 3px solid #7c3aed;
+    padding-left: 5px;
+}
+.cert-name b {
+    color: #2563eb;
+}
+
+.skill-badge {
+    display: inline-block;
+    background: #e0e7ff;
+    color: #1e40af;
+    padding: 8px 15px;
+    border-radius: 20px;
+    margin: 6px;
+    transition: 0.3s;
+}
+
+.skill-badge:hover {
+    background: #7c3aed;
+    color: white;
+    transform: scale(1.1);
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+}
+
+footer a {
+    display: inline-block;
+    margin: 5px 0;
+    text-decoration: none;
+    color: #2563eb;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* Callback Section */
+
+.callback-section{
+    display: block;
+    width: 866px;
+    height: 500px;
+    margin: 50px auto;
+    background: #ffffff;
+    padding: 50px;
+    border-radius: 14px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.callback-form{
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.form-group{
+    display: flex;
+    gap: 10px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    flex: 1;
+    min-width: 250px;
+    border: none;
+    border-bottom: 2px solid #6b7280;
+    padding: 14px 8px;
+    font-size: 1rem;
+    outline: none;
+    background: transparent;
+    transition: 0.3s;
+}
+
+.form-group textarea{
+    border: 2px solid #d1d5db;
+    border-radius: 10px;
+    resize: none;
+    padding: 15px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color: #2563eb;
+}
+
+.full-width{
+    width: 100%;
+}
+
+.word-limit{
+    display: inline-grid;
+    color: #6b7280;
+    margin-top: 8px;
+    display: block;
+}
+
+.submit-btn{
+    width: 220px;
+    padding: 14px;
+    border: none;
+    border-radius: 30px;
+    background: linear-gradient(135deg,#2563eb,#7c3aed);
+    color: white;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.submit-btn:hover{
+    transform: scale(1.05);
+    box-shadow: 0 8px 18px rgba(37,99,235,0.3);
+}
+
+        </style>
+    </head>
+    <body>
+        <img src="https://png.pngtree.com/element_our/20190530/ourmid/pngtree-flat-contact-icon-download-image_1257052.jpg">
+        <h1 class="name">S.SAHANA</h1>
+        <p class="role">Full Stack Web Developer</p>
+        <section class="sec-1">
+            <h2>Executive Summary:</h2>
+            <p>Aspiring Full Stack Developer with a strong foundation in web technology including HTML, CSS, JAVASCRIPT, ANGULAR. Currently pursuing MCA and actively building projects to enhance practical knowledge. Committed to developing scalable, user-centric applications and growing within a dynamic organisation</p>
+        </section>
+        <hr>
+        <section class="sec-2">
+            <h2>Education</h2>
+            <div class="edu-detail">
+                <h3 class="edu-head">PG Degree - MCA</h3>
+                <span>ANNA UNIVERSITY, BIT CAMPUS,Tiruchirappalli.</span>
+                <p class="edu-date">2025-present</p></div>
+            <div class="edu-detail"><h3 class="edu-head">UG Degree - BCA</h3>
+                <span class="institute">A.Veeriya Vandayar Memorial Sri Pushpam College, Thanjavur.</span>
+                <p class="edu-date">2022-2025</p></div>
+            <div class="edu-detail"><h3 class="edu-head">HSC</h3>
+                <span class="institute">ST.Gabriel's Girls Higher Secondary School,Pasupathikovil.</span>
+                <p class="edu-date">2021-2022</p></div>
+            <div class="edu-detail"><h3 class="edu-head">SSLC</h3>
+                <span class="institute">ST.Mary's Matriculation School,Pasupathikovil.</span>
+                <p class="edu-date">2019-2020</p></div>
+            </div>
+        </section>
+            <hr>
+        <section class="sec-3">
+            <h2 class="addition" >Additional</h2>
+               <div id="add-detail"><ul >
+                    <li>I attended a 30 days webinar in <span>Full Stack Development</span></li>
+                    <li>I attended a 30 days webinar in <span>Data Analysis.</span></li>
+                    <li>I attended a boot camp in <span>Cyber Security.</span></li>
+                    <li>I attended a 1 hour webinar in <span>GitHub.</span></li>
+                    <li>I just completed Deloitte Australia's <span>Data Analytics on Forage.</span></li>
+                </ul></div> 
+        </section>
+            <hr>
+        <section class="sec-4"> 
+                <h2>Certificates</h2>
+                <li class="cert-item">
+                    <span class="cert-name">HTML from <b>Sololearn</b></span><br>
+                    <span class="cert-name">CSS from <b>Sololearn</b></span><br>
+                    <span class="cert-name">Angular from <b>Infosys Springboard</b></span><br>
+                    <span class="cert-name">Javascript from <b>Udemy</b></span>
+                </li>
+        </section>
+            <hr>
+        <section class="sec-5">
+            <h2 id="skills">Skills</h2>
+            <h3 class="tech-skill">Tech Skills:</h3>
+            <div id="tech-skill">
+                <span class="skill-badge">HTML</span>
+                <span class="skill-badge">CSS</span>
+                <span class="skill-badge">Javascript</span></div>
+            <h3 class="soft-skill">Soft Skills:</h3>
+            <div id="soft-skill">
+                <span class="skill-badge">Problem solving</span>
+                <span class="skill-badge">Adaptability</span>
+                <span class="skill-badge">Communication</span>
+                <span class="skill-badge">Teamwork</span></div>
+        </section>
+            <hr>
+<!--Request CallBack section -->
+        <section id="callback" class="callback-section">
+            <h2>Request a Call Back</h2>
+            <form class="callback-form">
+                <div class="form-group">
+                    <select required>
+                        <option value="">Select</option>
+                        <option>Ms</option>
+                        <option>Mr</option>
+                    </select>
+                    <input type="text" placeholder="First Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" placeholder="Last Name" required>
+                    <input type="tel" placeholder="Mobile Number" required>
+                </div>
+                <div class="form-group">
+                <input type="email" placeholder="Email" required>
+                <input type="text" placeholder="Pincode" required>
+                </div>
+        <!-- Description Box -->
+                <div class="form-group full-width">
+                    <textarea 
+                        placeholder="Describe your doubt or message here..."
+                        maxlength="200"
+                        rows="6"
+                        required></textarea>
+                    <small class="word-limit">
+                        Maximum 200 characters allowed
+                    </small>
+                </div>
+        <!-- Submit Button -->
+                <button type="submit" class="submit-btn">Submit Request</button>
+            </form>
+        </section><br>
+<hr>
+        <footer class="Contact">
+            <h2>Contact:</h2>
+            <p>📌Thanjavur-614201</p>
+            <a href="tel:9486112834">📞+91 9486112834 </a><br>
+            <a href="mailto:Sahanayuga1923@gmail.com">📩Sahanayuga1923@gmail.com </a><br>
+            <a href="https://www.linkedin.com/in/sahana-s-b8233337b" target="_blank">🔗SAHANA|linkedin</a>
+        </footer>
+    </body>
+</html>
